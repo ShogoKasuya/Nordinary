@@ -2,7 +2,7 @@
     mb_language("japanese");
     mb_internal_encoding("UTF-8");
 
-    $to = 'eatalot0613@gmail.com';
+    $to = getenv('CONTACT_TO') ?: 'your-email@example.com';
     $subject = "任意の件名";
     $header = "From: 任意の送信元メールアドレス";
     $header .= "\n";
